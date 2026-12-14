@@ -18,6 +18,14 @@
 
 AI evaluation engineer based in Agadir, Morocco, with five years of programming behind me. I build and review the tasks used to test how well AI coding agents actually work.
 
+## Public work
+
+**[agent-eval-tasks](https://github.com/amjad-R/agent-eval-tasks)**
+Evaluation tasks for coding agents in the Harbor format, written from scratch. Every task ships with a reference solution and a set of deliberately wrong solutions, and CI proves that the tests accept the first and reject each of the others on the test named for it. Includes the validator, the CI pipeline, and the first model runs recorded per test.
+
+**[oss-pr-review-notes](https://github.com/amjad-R/oss-pr-review-notes)**
+Review notes on merged pull requests in Flask, Requests and MLflow. Each one names the commit, what I ran on both sides of the change, and what I found.
+
 ## AI evaluation work
 
 I work as an AI Expert Contributor through HireArt, and I have also worked with Alignerr and other AI data platforms. Project and client names are left out here because the work is under NDA, so the projects below are described by what they were.
@@ -43,7 +51,7 @@ The code review work was done on real repositories, including pandas, MLflow, Pr
 
 ## Web development
 
-- **Full-stack developer and team lead**, RankUp Marketing (2024 to 2025). Led a small team of developers, trained interns, and built projects in Laravel and Next.js.
+- **Full-stack developer and team lead**, RankUp Marketing (2024 to 2025). Led teams of developers, trained interns, and built projects in Laravel and Next.js.
 - **Freelance developer** on Upwork and Fiverr. WordPress and WooCommerce sites for travel agencies, riads, a private jet charter and e-commerce stores, with custom plugins, performance work and SEO.
 - [Top Rated on Upwork](https://www.upwork.com/freelancers/~01d117e2b00a62bd55) with a 100% Job Success score.
 
@@ -76,7 +84,7 @@ The code review work was done on real repositories, including pandas, MLflow, Pr
 
 ## Education
 
-- Higher National Diploma in Computer Science, Smart International Academy London (2024)
+- International Diploma in Computer Programming, Smart Intl Academy London (2024)
 - Economics, Ibn Zohr University, Agadir (in progress)
 - ALX: Software Engineering, AI Career Essentials, Founder Academy (2024)
 - Web Development and Programming, Atlantique Formation (2024)
