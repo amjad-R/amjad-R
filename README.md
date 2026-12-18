@@ -95,4 +95,4 @@ Arabic (native), English (fluent), Russian (fluent), French (intermediate)
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/ben-essafi-amjad/) · [Upwork](https://www.upwork.com/freelancers/~01d117e2b00a62bd55) · [Email](mailto:amjadbenessafi1@gmail.com)
+[Website](https://amjadbenessafi.com) · [LinkedIn](https://www.linkedin.com/in/ben-essafi-amjad/) · [Upwork](https://www.upwork.com/freelancers/~01d117e2b00a62bd55) · [Email](mailto:amjadbenessafi1@gmail.com)
